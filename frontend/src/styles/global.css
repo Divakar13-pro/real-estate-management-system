@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --gold:        #C9A84C;
+  --gold-lt:     #E8D5A0;
+  --gold-dk:     #9A7535;
+  --dark:        #0B0B0B;
+  --dark2:       #131313;
+  --dark3:       #1A1A1A;
+  --dark4:       #222222;
+  --dark5:       #2A2A2A;
+  --border:      rgba(201,168,76,0.14);
+  --border-h:    rgba(201,168,76,0.35);
+  --text:        #F0EBE0;
+  --muted:       #8A8070;
+  --dim:         #4E4840;
+  --success:     #4CAF80;
+  --danger:      #E05050;
+  --info:        #5B9BD5;
+  --warn:        #E0A050;
+  --r:           5px;
+  --r-lg:        10px;
+  --r-xl:        16px;
+  --nav-h:       64px;
+  --sidebar-w:   240px;
+  --shadow:      0 4px 24px rgba(0,0,0,0.4);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--dark);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 500; }
+
+a { color: var(--gold); text-decoration: none; }
+a:hover { opacity: 0.8; }
+
+button { cursor: pointer; font-family: 'DM Sans', sans-serif; }
+
+input, textarea, select {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--dark3);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: var(--r);
+  padding: 10px 14px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color .2s, background .2s;
+  width: 100%;
+}
+input::placeholder, textarea::placeholder { color: var(--dim); }
+input:focus, textarea:focus, select:focus {
+  border-color: var(--border-h);
+  background: var(--dark4);
+}
+select option { background: var(--dark3); }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--dark2); }
+::-webkit-scrollbar-thumb { background: var(--dark5); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--dim); }
